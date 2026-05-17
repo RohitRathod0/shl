@@ -1,0 +1,11 @@
+.git
+.pytest_cache
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.env
+uvicorn.log
+uvicorn.stdout.log
+uvicorn.stderr.log
+harness_results.txt

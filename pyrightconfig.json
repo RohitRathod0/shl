@@ -1,0 +1,7 @@
+{
+  "pythonVersion": "3.11",
+  "venvPath": "C:/Users/rohit/anaconda3",
+  "include": ["app", "agent", "catalog", "retrieval"],
+  "exclude": ["frontend", "data", "scratch_test.py"],
+  "reportMissingModuleSource": "none"
+}

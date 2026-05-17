@@ -1,0 +1,22 @@
+# ── Phase 1: Foundation & Data Layer ──────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+pydantic>=2.7.4
+pydantic-settings>=2.2.1
+sentence-transformers==2.7.0
+faiss-cpu==1.8.0
+numpy==1.26.4
+python-dotenv>=1.0.1
+structlog==24.1.0
+pytest==8.2.0
+pytest-asyncio==0.23.6
+httpx==0.27.0
+
+# ── Phase 2: LangGraph Agent & Gemini LLM ─────────────────────────────────
+# Pin to a known-compatible stack: langchain 0.3.x + langchain-core 0.3.x + langgraph 0.2.x
+langchain>=0.3.0,<0.4.0
+langchain-core>=0.3.0,<0.4.0
+langchain-google-genai>=2.0.0,<3.0.0
+langgraph>=0.2.0,<0.3.0
+google-generativeai>=0.7.0
+tenacity==8.3.0
